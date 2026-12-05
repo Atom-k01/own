@@ -1,9 +1,6 @@
 # > 流媒体pornemby服务器
-DOMAIN,sptv.ii00.cc
-DOMAIN,wptv.ii00.cc
-DOMAIN,sgtv.ii00.cc
-DOMAIN,wgtv.ii00.cc
 DOMAIN,v1.uhdnow.com
+DOMAIN,v1.uhdgo.com
 
 # > 流媒体Odyssey服务器
 DOMAIN,cf.odysseyplus.site
@@ -17,15 +14,8 @@ DOMAIN,stream-us.odysseyplus.site
 DOMAIN,stream-kr.odysseyplus.site
 
 # > POLO
-DOMAIN,fun.poloemby.xyz
-DOMAIN,auto.polodns.xyz
-DOMAIN,audio.poloemby.xyz
-DOMAIN,abook.poloemby.xyz
-
-#CC
-DOMAIN,cc.coemn.com
-DOMAIN,cc.embycc.link
-DOMAIN,lt1.carryz.net
+DOMAIN,ee.poloco.org
+DOMAIN,apro.poloco.org
 
 #han
 DOMAIN,de.ddns.me
@@ -35,8 +25,3 @@ DOMAIN,us.emby857.xyz
 IP-CIDR,154.40.54.28/32,no-resolve
 IP-CIDR,5.9.136.121/32,no-resolve
 
-#未响
-DOMAIN,music.mefun.org
-
-#Best
-DOMAIN,emby-v.gdsuite.top
